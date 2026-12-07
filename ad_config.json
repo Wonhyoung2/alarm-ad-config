@@ -1,8 +1,8 @@
 {
   "enabled": true,
   "left": {
-    "title": "왼쪽 광고 제목",
-    "body": "왼쪽 안내 또는 스폰서 문구",
+    "title": "고속버스예매",
+    "body": "빠르고 안전한 이동수단. 서울고속버스",
     "image_url": "https://raw.githubusercontent.com/Wonhyoung2/alarm-ad-config/main/DYAD1.jpg",
     "crop_box": [0.0, 0.0, 1.0, 1.0],
     "link_url": "https://www.exterminal.co.kr/"

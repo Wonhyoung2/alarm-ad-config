@@ -8,10 +8,10 @@
     "link_url": "https://www.exterminal.co.kr/"
   },
   "right": {
-    "title": "오른쪽 광고 제목",
-    "body": "오른쪽 별도 안내 또는 다른 링크",
+    "title": "하단배너 광고문의",
+    "body": "광고문의 링크참조",
     "image_url": "https://raw.githubusercontent.com/Wonhyoung2/alarm-ad-config/main/DYAD2.jpg",
     "crop_box": [0.0, 0.0, 1.0, 1.0],
-    "link_url": "https://media.naver.com/press/374"
+    "link_url": "https://www.exterminal.co.kr/"
   }
 }
